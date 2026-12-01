@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked": "2026-11-24",
+  "checked": "2026-12-01",
   "sources": {
     "officeholders": {
       "url": "https://www.uscis.gov/citizenship/testupdates",
@@ -8,7 +8,7 @@
     },
     "senators": {
       "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-      "source_updated": "2026-11-18T12:08-05:00"
+      "source_updated": "2026-11-30T15:45-05:00"
     },
     "representatives": {
       "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
@@ -1758,7 +1758,7 @@
       "capital": "Oklahoma City",
       "governor": "J. Kevin Stitt",
       "senators": [
-        "Alan Armstrong",
+        "Kevin Hern",
         "James Lankford"
       ],
       "representatives": [
