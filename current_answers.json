@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked": "2026-11-24",
+  "checked": "2026-12-08",
   "sources": {
     "officeholders": {
       "url": "https://www.uscis.gov/citizenship/testupdates",
@@ -8,11 +8,11 @@
     },
     "senators": {
       "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-      "source_updated": "2026-11-18T12:08-05:00"
+      "source_updated": "2026-11-30T15:45-05:00"
     },
     "representatives": {
       "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
-      "source_updated": "November 3, 2026",
+      "source_updated": "December 3, 2026",
       "congress": 119
     },
     "governors": {
@@ -325,7 +325,7 @@
         },
         {
           "district": "34",
-          "name": "Jimmy Gomez"
+          "name": null
         },
         {
           "district": "35",
@@ -1758,13 +1758,13 @@
       "capital": "Oklahoma City",
       "governor": "J. Kevin Stitt",
       "senators": [
-        "Alan Armstrong",
+        "Kevin Hern",
         "James Lankford"
       ],
       "representatives": [
         {
           "district": "1",
-          "name": "Kevin Hern"
+          "name": "Mark Tedford"
         },
         {
           "district": "2",
